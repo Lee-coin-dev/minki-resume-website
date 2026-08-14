@@ -1,0 +1,278 @@
+{
+  "intro": {
+    "name": "Minki Suh",
+    "tagline": "Student · Athlete · Musician · Emerging Creator",
+    "bio": "Welcome to Minki Suh. This website is my integrated portfolio that ranges from Activities, Projects, Volunteership and Honors.",
+    "heroImage": "images/intro/introimage.jpg",
+    "about": "Hello I am Irene Minki Suh and I am a ninth grader at Fay School from the Republic of Korea. Hesperornis was a semi-aquatic bird that lived during the Cretaceous Period. They always had to dive underwater and hunt for food, despite the furious predators. Even knowing the risks, they always did. I believe this represents my way of living. People around me tell me to do only useful things, but I believe everything will be used one day. I do not regret spending my time on many different things rather than focusing on one thing when I was younger. I am still willing to take bigger risks as I grow, like how Hesperornis dives underwater every day.",
+    "profileImage": "images/intro/profile.jpg",
+    "videoUrl": "https://www.youtube.com/embed/6mgNPUZqAmw",
+    "contact": {
+      "name": "Minki Suh",
+      "email": "minkisuh@caelumprep.com",
+      "tel": "(+82)10-6251-6701",
+      "address": "37-48 Jamwon-Ro, Seoul, South Korea"
+    }
+  },
+  "academics": {
+    "gpa": "",
+    "testScores": [],
+    "courses": [],
+    "schools": [
+      {
+        "name": "Seoul Academy",
+        "address": "16, Samseong-ro 64-gil, Gangnam-gu, Seoul, 06191, Republic of Korea",
+        "grade": "5th — 7th",
+        "period": "January 2022 — June 2025",
+        "logo": "images/academics/seoul-academy.png"
+      },
+      {
+        "name": "Fay School",
+        "address": "48 Main St, Southborough, MA 01772 USA",
+        "grade": "8th",
+        "period": "September 2025 — Present",
+        "logo": "images/academics/fay-school.png"
+      }
+    ]
+  },
+  "activities": [
+    {
+      "title": "Student Council & Class Representative",
+      "org": "Seoul Academy",
+      "period": "Aug 2023 — July 2025",
+      "role": "Secretary · 7th Grade Representative · 6th Grade Representative",
+      "description": "Organized school events including the science fair, bazaar market, sports day, and donations to the Purme Foundation. Recorded weekly council meetings, strengthened public speaking, and learned to solve problems by listening to diverse student perspectives. As class representative, also supported admissions events and learned that understanding people is often more useful than only following the rule book.",
+      "media": ["images/activities/council.PNG"]
+    },
+    {
+      "title": "Admission Helper at Fay School",
+      "org": "Fay School",
+      "period": "September 2025 — Present",
+      "role": "Admissions Helper",
+      "description": "Helped admissions create videos, communicate with student families, and prepare gifts for incoming families. The role showed me what it means to support a community from behind the scenes.",
+      "media": []
+    },
+    {
+      "title": "Rhythmic Gymnastics",
+      "org": "Independent Competition",
+      "period": "Jan 2016 — Present",
+      "role": "Freehand · Ball · Clubs · Ribbon",
+      "description": "Competed at The Fairy Korea, SHINE Cup, and Seoul RG Challenge Cup, placing second in Ball and Rhythm Gymnastics. Performing within 60–90 seconds trained me to handle anxiety, maintain extreme focus, and recover from visible failure without panic.",
+      "media": ["images/activities/rhythm.jpg"]
+    },
+    {
+      "title": "K-pop Dance",
+      "org": "School Dance Club",
+      "period": "Jan 2025 — March 2025",
+      "role": "Choreographer",
+      "description": "Performed at Halloween and Winter Festival and adapted choreography inspired by “Super Shy” and “Rockstar.” Trying movements independently helped me lead the team and expand student engagement.",
+      "media": ["images/activities/K-pop.png"]
+    },
+    {
+      "title": "Orchestra & Wind Ensemble",
+      "org": "School Music Program",
+      "period": "Aug 2024 — Present",
+      "role": "Flutist · First Chair",
+      "description": "Performed at Thanksgiving Service, Christmas Festival, admissions events, winter and spring concerts. Serving as second chair in eighth grade and first chair in ninth grade taught me to divide my attention, listen across the ensemble, and maintain precise tones with other flutists.",
+      "media": ["images/activities/orchestra.png"]
+    },
+    {
+      "title": "Bye Bye Birdie Musical",
+      "org": "Fay School",
+      "period": "Nov 2025 — April 2026",
+      "role": "Mrs. Cooper",
+      "description": "Performed in songs and dances including “Kids,” “Ed Sullivan,” and “Honestly Sincere.” I learned punctuality, dedication, and how powerfully a large group can work together.",
+      "media": ["images/activities/musical.JPG"]
+    },
+    {
+      "title": "Red Cross Orchestra",
+      "org": "Red Cross",
+      "period": "June 2026 — Present",
+      "role": "Flutist & Volunteer",
+      "description": "Perform in volunteering events, including performances at a prison. I realized music is not only a personal pursuit, but also a way to donate talent and comfort communities.",
+      "media": ["images/activities/orchestra.png"]
+    },
+    {
+      "title": "Eco-Alliance",
+      "org": "Fay School",
+      "period": "Aug 2025 — Present",
+      "role": "Active Member",
+      "description": "Led Earth Day speeches and environmental projects, developing an everyday awareness of waste that often goes unnoticed.",
+      "media": []
+    },
+    {
+      "title": "Tennis Varsity",
+      "org": "Fay School",
+      "period": "February 2026 — Present",
+      "role": "Singles & Doubles Player",
+      "description": "Competed against St. Mark’s, Groton, Middlesex, Austin Prep, Windsor, and Dana Hall. Two games each week deepened my experience and strengthened cooperation with teammates.",
+      "media": ["images/activities/tennis.jpg"]
+    },
+    {
+      "title": "Volleyball Junior Varsity",
+      "org": "Fay School",
+      "period": "September 2025 — Present",
+      "role": "Setter · Receiver · Hitter",
+      "description": "Tried every position and competed weekly against Dana Hall, Worcester, and Middlesex. Playing with students from around the world built teamwork and social confidence.",
+      "media": ["images/activities/volleyball.jpg"]
+    },
+    {
+      "title": "Skiing",
+      "org": "Fay School · Nashoba Valley Ski Area",
+      "period": "November 2025 — Present",
+      "role": "Skier & Peer Helper",
+      "description": "Experienced a nature-friendly ski course unlike Korea’s artificial facilities and helped beginner peers learn to ski.",
+      "media": ["images/activities/ski.jpg"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Automata Project — The Waves",
+      "period": "November 2025 — May 2026",
+      "role": "Designer & Maker",
+      "tools": ["Automata", "Prototyping"],
+      "summary": "Created two drafts and a final self-operating machine with a partner during Creators class. “The Waves” represents the flow of time through the metaphor of waves, symbolizing permanent life.",
+      "media": ["placeholder"],
+      "link": ""
+    },
+    {
+      "title": "Identity Website Development / AI Vibe-Coding",
+      "period": "May 2026 — Aug 2026",
+      "role": "Project Leader / Front-End Developer",
+      "tools": ["JavaScript", "HTML", "AI Prototyping"],
+      "summary": "Founded and led a multidisciplinary team, coordinating designers and planners from concept to implementation. Built an identity portfolio while developing front-end and AI-prototyping skills.",
+      "media": ["images/projects/aiwebsite.png"],
+      "link": "https://lee-coin-dev.github.io/minki-portfolio/Minki_Mainpage/"
+    },
+    {
+      "title": "Photojournalism: Tennis with Nature",
+      "period": "May 2026 — Aug 2026",
+      "role": "Main Writer and Editor",
+      "tools": ["Research", "Writing", "Photojournalism"],
+      "summary": "Researched and authored a visual story about how tennis courts can preserve nature, synthesizing environmental sources into a cohesive narrative.",
+      "media": ["images/projects/photojournalism.jpg"],
+      "link": ""
+    }
+  ],
+  "sportsVolunteer": [
+    {
+      "type": "volunteer",
+      "title": "Basketball Competition Game Changer Helper",
+      "org": "Fay School",
+      "period": "April 2026",
+      "role": "Scoreboard & Poster Helper",
+      "result": "Kept the scoreboard and created posters to cheer for teams, discovering that positive energy can support players on court.",
+      "media": []
+    },
+    {
+      "type": "volunteer",
+      "title": "Easter Egg Hunt for Pre-K Students",
+      "org": "Fay School",
+      "period": "April 2026",
+      "role": "Event Helper",
+      "result": "Hid eggs for the Pre-K hunt and adapted the environment to keep toddlers safe.",
+      "media": []
+    },
+    {
+      "type": "volunteer",
+      "title": "Food Organization at St. Mark’s",
+      "org": "St. Mark’s",
+      "period": "October 2025",
+      "role": "Food Organizer",
+      "result": "Organized food sent to charities, managed storage, and learned how a distribution center operates.",
+      "media": []
+    },
+    {
+      "type": "volunteer",
+      "title": "Department of Children and Family Gift Assembly",
+      "org": "Department of Children and Family",
+      "period": "December 2025",
+      "role": "Gift Coordinator",
+      "result": "Organized donations by recipient and built age-appropriate auxiliary gift sets so a large influx of student donations was ready for delivery.",
+      "media": []
+    }
+  ],
+  "research": [
+    {
+      "title": "The Concord Review",
+      "institution": "Independent Historical Research",
+      "period": "Aug 2025 — Nov 2025",
+      "abstract": "A research and publication project examining Western interior history. Select the entry to expand the full project note and source link.",
+      "publication": "The Concord Review",
+      "link": "https://docs.google.com/document/d/1OfJgRQNE4EbtaRdvdlw6CpsWh8FTPu0A5Kc1FzxkorQ/edit?tab=t.0",
+      "media": ["images/research/westerninterior.png"]
+    }
+  ],
+  "honors": [
+    {
+      "type": "honor",
+      "title": "Academic Honors & Awards",
+      "issuer": "Academic Institutions",
+      "date": "2021 — 2026",
+      "grade": "High Honors · Awards · Certificates",
+      "media": ["placeholder"],
+      "awards": [
+        "Effort High Honors (Fay School) — Jun 2026",
+        "Academic High Honors (Fay School) — Dec 2025",
+        "Honor Roll — June 2025",
+        "Chinese Character Proficiency Test — October 2021",
+        "Chinese Character Proficiency Test — June 2021",
+        "The Best Reader Award — February 2022",
+        "Most Improved Math Award — June 2025",
+        "89th Rising Stars Competition: Second place — August 2025",
+        "Certificate of Participant, National History Day Korea — February 2025",
+        "Best Debater — December 2024",
+        "Academic Excellence in Mathematics — December 2024",
+        "Promising Young Writer — December 2024",
+        "Principal’s Honor Roll — December 2024"
+      ]
+    },
+    {
+      "type": "honor",
+      "title": "Arts Honors & Awards",
+      "issuer": "Arts & Music Institutions",
+      "date": "2018 — 2025",
+      "grade": "First & Second Place · Awards",
+      "media": ["placeholder"],
+      "awards": [
+        "Science Imagination Drawing Contest: Second Place — April 2019",
+        "84th World Children’s Art Conference: Second Place — July 2019",
+        "Young Talented Musician — June 2025",
+        "Picasso Award — June 2025",
+        "National Student Music Competition (Piano): First Place — October 2020",
+        "Outstanding Dancer — December 2024",
+        "82nd World Children’s Art Conference: First Place — July 2018"
+      ]
+    },
+    {
+      "type": "honor",
+      "title": "Sports Honors & Awards",
+      "issuer": "Rhythmic Gymnastics Competitions",
+      "date": "2019 — 2023",
+      "grade": "First · Second · Third · Fourth Place",
+      "media": [
+        "images/honors/rhythm1.jpg",
+        "images/honors/rhythm2.jpg",
+        "images/honors/rhythm3.jpg",
+        "images/honors/rhythm4.jpg",
+        "images/honors/rhythm5.jpg"
+      ],
+      "awards": [
+        "Love “RG” Challenge 2021 (Ball): First Place — January 2021",
+        "Love “RG” Challenge 2021: First Place — January 2021",
+        "2022 “THE FAIRY” KOREA (Clubs): Second Place — November 2022",
+        "2022 “THE FAIRY” KOREA: First Place — November 2022",
+        "2021 “THE FAIRY” KOREA (Clubs): Second Place — December 2021",
+        "2021 “THE FAIRY” KOREA: First Place — December 2021",
+        "Team 5H “THE HARMONY”: Fourth Place — June 2021",
+        "RE:BORN PROJECT (Ribbon): Third Place — May 2021",
+        "2nd Seoul RG Challenge Cup (Clubs): First Place — April 2023",
+        "2nd Seoul RG Challenge Cup: Second Place — April 2023",
+        "2nd Seoul RG Challenge Cup (Ribbon): Second Place — April 2023",
+        "2nd National Rhythmic Gymnastics Dream Tree Festival: Second Place — October 2019",
+        "Rhythmic Gymnastics Individual Clubs: First Place — June 2022",
+        "The Best Runner Award — July 2019"
+      ]
+    }
+  ]
+}
