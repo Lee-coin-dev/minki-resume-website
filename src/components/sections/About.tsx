@@ -12,7 +12,6 @@ export function About() {
 
       <div className="about-grid">
         <Reveal className="about-copy">
-          <span className="drop-cap" aria-hidden="true">H</span>
           <p>{intro.about}</p>
         </Reveal>
 

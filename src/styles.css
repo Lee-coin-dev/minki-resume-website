@@ -85,13 +85,13 @@ button {
 }
 
 .section-heading h2 {
-  max-width: 10ch;
+  max-width: 12ch;
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(4rem, 10vw, 9rem);
+  font-size: clamp(2.8rem, 6.4vw, 6rem);
   font-weight: 300;
-  letter-spacing: -0.055em;
-  line-height: 0.75;
+  letter-spacing: -0.045em;
+  line-height: 0.88;
 }
 
 .section-number {
@@ -119,9 +119,13 @@ button {
   background: #d4d4d0;
 }
 
-.media-frame img {
+.media-frame img,
+.media-frame iframe {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
+  border: 0;
   object-fit: cover;
   object-position: center;
 }
@@ -284,10 +288,10 @@ button {
   flex-direction: column;
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(7rem, 17vw, 17rem);
+  font-size: clamp(5.2rem, 12.5vw, 12.5rem);
   font-weight: 300;
-  letter-spacing: -0.085em;
-  line-height: 0.58;
+  letter-spacing: -0.07em;
+  line-height: 0.72;
 }
 
 .hero-surname {
@@ -302,7 +306,7 @@ button {
   bottom: 3.5rem;
   width: min(25rem, 30vw);
   margin: 0;
-  font-size: 0.86rem;
+  font-size: 1.05rem;
   letter-spacing: 0.02em;
   line-height: 1.7;
 }
@@ -343,29 +347,12 @@ button {
   align-items: start;
 }
 
-.about-copy {
-  position: relative;
-  padding-left: 8vw;
-}
-
 .about-copy p {
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(1.65rem, 3.2vw, 3.25rem);
-  letter-spacing: -0.025em;
-  line-height: 1.18;
-}
-
-.drop-cap {
-  position: absolute;
-  top: -5rem;
-  left: 0;
-  color: var(--forest);
-  font-family: var(--display);
-  font-size: 10rem;
-  font-style: italic;
-  line-height: 1;
-  opacity: 0.12;
+  font-size: clamp(1.24rem, 2.4vw, 2.44rem);
+  letter-spacing: -0.02em;
+  line-height: 1.28;
 }
 
 .profile-placeholder {
@@ -415,10 +402,10 @@ button {
 .video-heading h2 {
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(4rem, 8vw, 8rem);
+  font-size: clamp(2.8rem, 5.4vw, 5.4rem);
   font-weight: 300;
-  letter-spacing: -0.06em;
-  line-height: 0.78;
+  letter-spacing: -0.05em;
+  line-height: 0.88;
 }
 
 .video-frame {
@@ -453,16 +440,16 @@ button {
 .academic-name h3 {
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(2rem, 3.5vw, 4rem);
+  font-size: clamp(1.6rem, 2.6vw, 3rem);
   font-weight: 300;
-  letter-spacing: -0.045em;
-  line-height: 0.9;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
 }
 
 .academic-address,
 .academic-period {
   margin: 0;
-  font-size: 0.82rem;
+  font-size: 1.02rem;
   line-height: 1.65;
 }
 
@@ -484,6 +471,7 @@ button {
 .activity-story {
   display: grid;
   gap: 1.5rem;
+  align-content: start;
 }
 
 .activity-image {
@@ -524,6 +512,29 @@ button {
   aspect-ratio: 16 / 10;
 }
 
+.story-1 .activity-image:has(.video-embed),
+.story-2 .activity-image:has(.video-embed),
+.story-3 .activity-image:has(.video-embed),
+.story-4 .activity-image:has(.video-embed) {
+  aspect-ratio: auto;
+  min-height: 0;
+  align-self: start;
+}
+
+.video-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.video-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 .activity-story.text-only {
   align-self: end;
   padding: 3rem;
@@ -548,10 +559,10 @@ button {
 .honor-copy h3 {
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(2.2rem, 4.5vw, 5rem);
+  font-size: clamp(1.7rem, 3.2vw, 3.5rem);
   font-weight: 300;
-  letter-spacing: -0.05em;
-  line-height: 0.9;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
 }
 
 .activity-caption .role {
@@ -567,8 +578,8 @@ button {
 .project-copy > p {
   max-width: 43rem;
   margin: 1rem 0 0;
-  font-size: 0.9rem;
-  line-height: 1.75;
+  font-size: 1.12rem;
+  line-height: 1.7;
 }
 
 /* Projects */
@@ -686,8 +697,12 @@ button {
 .volunteer-item article > p {
   max-width: 46rem;
   margin: 0;
-  font-size: 0.91rem;
-  line-height: 1.75;
+  font-size: 1.12rem;
+  line-height: 1.7;
+}
+
+.volunteer-item .text-link {
+  margin-top: 1.4rem;
 }
 
 /* Research */
@@ -700,38 +715,27 @@ button {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 4vw;
+  align-items: start;
 }
 
 .research-card {
   display: grid;
-  grid-template-columns: 1fr 1.1fr;
-  gap: 3vw;
+  grid-template-columns: 1fr;
+  gap: 1.6rem;
   align-items: start;
   padding: 2vw;
   border: 1px solid var(--line);
   background: var(--paper);
 }
 
+.research-copy h3 {
+  margin-top: 0.2rem;
+  font-size: clamp(1.55rem, 2.3vw, 2.8rem);
+}
+
 .research-cover {
+  width: min(100%, 14rem);
   aspect-ratio: 3 / 4;
-}
-
-.research-copy button {
-  display: flex;
-  width: 100%;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-  text-align: left;
-}
-
-.research-copy button > span {
-  font-family: var(--display);
-  font-size: 2rem;
 }
 
 .research-detail {
@@ -740,8 +744,8 @@ button {
 
 .research-detail p {
   margin: 1.5rem 0;
-  font-size: 0.84rem;
-  line-height: 1.75;
+  font-size: 1.05rem;
+  line-height: 1.7;
 }
 
 /* Honors */
@@ -770,6 +774,16 @@ button {
 
 .honor-gallery .placeholder {
   aspect-ratio: 4 / 5;
+}
+
+.certificate-gallery .placeholder {
+  aspect-ratio: 4 / 3;
+  background: #fff;
+}
+
+.certificate-gallery .media-frame img {
+  object-fit: contain;
+  background: #fff;
 }
 
 .honor-gallery .placeholder:first-child:last-child {
@@ -802,8 +816,8 @@ button {
   padding: 0.75rem 0;
   border-bottom: 1px solid var(--line);
   counter-increment: awards;
-  font-size: 0.8rem;
-  line-height: 1.45;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
 .honor-copy li::before {
@@ -839,10 +853,10 @@ button {
 .contact-section h2 {
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(8rem, 21vw, 21rem);
+  font-size: clamp(5.6rem, 14vw, 14rem);
   font-weight: 300;
-  letter-spacing: -0.085em;
-  line-height: 0.54;
+  letter-spacing: -0.07em;
+  line-height: 0.72;
 }
 
 .contact-section h2 i {
@@ -866,7 +880,7 @@ button {
   margin: 0;
   padding: 0.8rem 0;
   border-bottom: 1px solid rgba(245, 243, 238, 0.25);
-  font-size: 0.82rem;
+  font-size: 1rem;
 }
 
 .contact-credit {
@@ -891,7 +905,7 @@ button {
   }
 
   .section-heading h2 {
-    font-size: clamp(3.8rem, 18vw, 7rem);
+    font-size: clamp(2.6rem, 12vw, 4.6rem);
   }
 
   .menu-toggle {
@@ -944,8 +958,8 @@ button {
   }
 
   .hero-title h1 {
-    font-size: clamp(6.3rem, 32vw, 11rem);
-    line-height: 0.64;
+    font-size: clamp(4.6rem, 22vw, 8rem);
+    line-height: 0.74;
   }
 
   .hero-surname {
@@ -956,7 +970,7 @@ button {
     right: 1.2rem;
     bottom: 4.5rem;
     width: 65vw;
-    font-size: 0.76rem;
+    font-size: 0.95rem;
   }
 
   .scroll-cue {
@@ -1060,7 +1074,7 @@ button {
   }
 
   .contact-section h2 {
-    font-size: clamp(7rem, 32vw, 13rem);
+    font-size: clamp(4.8rem, 20vw, 9rem);
   }
 
   .contact-links {
@@ -1094,7 +1108,7 @@ button {
   }
 
   .academic-name h3 {
-    font-size: 2.5rem;
+    font-size: 2rem;
   }
 
   .activity-story:nth-child(even) {

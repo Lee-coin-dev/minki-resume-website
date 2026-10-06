@@ -20,6 +20,12 @@ export function Volunteership() {
                 <span>{item.period}</span>
               </div>
               <p>{item.result}</p>
+              {item.link && (
+                <a className="text-link" href={item.link} target="_blank" rel="noreferrer">
+                  {item.link.includes('youtube') ? 'Watch performance' : 'View record'}
+                  <span aria-hidden="true">↗</span>
+                </a>
+              )}
             </article>
           </Reveal>
         ))}

@@ -89,7 +89,7 @@
 
 #### 4.1.2 Introduction Video
 - **역할**: Introudction Video 보여주기.
-- https://www.youtube.com/watch?v=6mgNPUZqAmw 유투브 미디어 플레이어 삽입.
+- https://www.youtube.com/watch?v=rH1UuhRG2pA 유투브 미디어 플레이어 삽입.
 
 
 ### 4.2 Academics
@@ -107,7 +107,7 @@ Fay School  48 Main St, Southborough, MA 01772 USA                              
 - **Reference Image Folder**: images/activities
 - **레이아웃 지시**: 카드가 아닌 "매거진 화보"처럼 이미지가 크게, 텍스트는 이미지 옆 또는 위에 캡션 형태로. 항목마다 이미지 크기·위치를 다르게 배치해 리듬감을 준다 (비대칭 그리드). No image 지칭 시 텍스트만 사용. 이미지가 placeholder로 지칭되어 있을 시 회색 박스로 추후 편집점 명시. 이미지 중복 시 중복 이미지를 삽입하지 않고 해당 이미지에 두 이력을 함께 서술하는 레이아웃 사용.
 
-image: images/activities/council.png
+video: https://www.youtube.com/watch?v=pX2h2gdSP1E
 Student Council							                                        
 Secretary & 7th Grade Representative & 6th Grade Representative                                                    Aug 2023 ~ July 2025
 As a leading position, organized and created school events, such as science fair, bazaar market, sports day, and donations to the Purme Foundation, which supports people with autism through medical treatment, special job education.
@@ -127,20 +127,20 @@ Helped admissions in creating videos about Fay School and communicating with stu
 Learned how it feels like to be a person who is helping from behind the scenes. 
 Bridged the gap between the school and the newly incoming families, which showed me not only the school attendants, but also the people whose wish was coming to our school.
  
-image: images/activities/rhythm.jpg
+video: https://www.youtube.com/watch?v=ZfpBdN6c6WE
 Rhythmic Gymnastics 									       Jan 2016 ~ Present
 Freehand, Ball, Clubs, and Ribbon Gymnastics 
 Competed in gymnastics competitions, including 2023 The Fairy Korea, 2023-2024 SHINE Cup Rhythm Gymnastics Competition, and The Seoul RG Challenge Cup, placing 2nd in the Ball routine and Rhythm Gymnastics.
 Conditioned by the brain to handle anxiety and maintain extreme focus through numerous experiences of performing in front of large crowds within 60-90 seconds. 
 Taught me how to recover from visible or public failures without panic ruining my entire performance. 
 
-image: images/activities/K-pop.png
+video: https://www.youtube.com/watch?v=svDEqpIuuas
 K-pop Dance                                                                                                                                                 Jan 2025 ~ March 2025
 Choreographer
 member of a Dance Club, performed at major school events such as Halloween and Winter Festival, creating dance choreography by modifying K-pop dance inspired by Supershy and Rockstar.
 Expanded student engagement and learned how to lead the team by trying out different dances by myself.
 
-image: images/activities/orchestra.png
+video: https://www.youtube.com/watch?v=ZdLqFO6Ybuo
 Orchestra
 Aug 2024 ~ Jun 2025
 As a member of the orchestra as a flutist, I performed at major annual events such as the Thanksgiving Service, Christmas festival, and Spring concert, representing the orchestra at the Admissions Information Session Pre-Ceremony.
@@ -158,7 +158,7 @@ Bye Bye Birdie Musical                                                          
 Played a role called Mrs. Cooper, who was a parent of two kids. I was involved in songs and dances such as, Kids, Ed Sullivan, and Honestly Sincere. I learned how to be punctual and dedicated to work with a big group of people. 
 saw how incredibly a group of people can work together, rather than an individual.
 
-image: images/activities/orchestra.jpg
+video: https://www.youtube.com/watch?v=EXwMRhyvPlc
 Red Cross Orchestra                                                                                                                            June 2026 ~ present                                                                                                                       Flutist  & volunteer                                                                                                                                              
 Red Cross Orchestra is an orchestra that works as a volunteer charity group as well. We have numerous events and volunteering opportunities, such as performing at the prison. I participate as a flutist. 
 Realized that music is not only my personal status, but also a tool to donate my talent and comfort the communities. 
@@ -168,7 +168,7 @@ Eco-Alliance       										Aug 2025 ~ present
 Eco-Alliance is the environmentally friendly group that has the ultimate goal of saving the Earth. I was an active member of the eco- alliance club, leading speeches on Earth days and working on projects for the environment.
 Got opportunities to speak in front of a crowd on days like the Earth day and developed daily awareness of waste getting produced when it is unnoticed by people. 
 
-image: images/activities/tennis.jpg
+video: https://www.youtube.com/watch?v=z9MJi_-yYUg
 Tennis Varsity at Fay School							        February 2026 ~ Present
 Single/Double player
 As a single and double player at Fay, I competed against St.Marks School, Groton School, Middlesex School, Austin Prep, Windsor School, and Dana Hall School.
@@ -219,6 +219,19 @@ April 2026
 Helped out in keeping the score board and creating posters to cheer for teams.
 Discovered that my positive attitude and enthusiasm can help the players on the courts as well.
 
+Marine Lens: Florida Keys                                                                                                                        August 2026                                                                                                                                   
+Citizen Scientist   https://drive.google.com/file/d/1mVBHTCLfL7Lyn6pvLZVbj8ybyiN_KgA6/view?usp=sharing  
+Contributed to marine conservation by analyzing over 100 underwater video clips of the Western Dry Rocks ecosystem to classify fish species for a comprehensive analytical report detailing ecosystem observations.
+
+Beluga Bits 										        August 2026
+Citizen Scientist    https://drive.google.com/file/d/1tJ4Hoa_wuGEmA3KVKLiGPHC4IOSHEc80/view?usp=sharing                                                                                                                                 
+Analyzed underwater photography of beluga whales in Hudson Bay, Canada, classifying visual data to support marine researchers in tracking population dynamics, migration movements, and social behaviors.
+
+Red Cross Youth Orchestra Somang Prison Annual Recital                                                                 August 2026
+Flutist	https://www.youtube.com/watch?v=EXwMRhyvPlc
+Served as a flutist with the Red Cross Youth Orchestra during skill-based volunteer visits to Somang Prison, performing for incarcerated individuals to share the uplifting power of music with socially isolated populations.
+
+
 Easter Egg for Pre-K students helper
 April 2026
 I hide easter eggs for the Pre-K easter egg hunt.
@@ -242,9 +255,14 @@ transformed the massive influx of student donations into an organized pile of gi
 - **레이아웃 지시**: 학술적 신뢰감을 위해 이 섹션만 상대적으로 정돈된 그리드(대칭)로. 논문 표지/포스터 이미지를 썸네일로, 클릭 시 상세 텍스트 확장(아코디언 또는 모달).
 
 image: images/research/westerninterior.png
-The Concord Review 							         Aug 2025 ~ Nov 2025
-(https://docs.google.com/document/d/1OfJgRQNE4EbtaRdvdlw6CpsWh8FTPu0A5Kc1FzxkorQ/edit?tab=t.0)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Western Interior Sea: Marine Life Before and After K-Pg Extinction							         July 2026
+Curieux Review(https://docs.google.com/document/d/1OfJgRQNE4EbtaRdvdlw6CpsWh8FTPu0A5Kc1FzxkorQ/edit?tab=t.0)
+Authored a research paper that analyzes the prehistoric Western Interior Sea marine ecosystem and draws paleontological parallels between its eventual collapse and modern anthropogenic climate change.
+
+The Dynamic Nature of Western Music Throughout Its History                                                         August 2026
+Social Science and Humanities Journal   https://sshjournal.com/index.php/sshj/article/view/2399
+Authored a research paper by leveraging live performance experience and technical flute expertise to trace the historical evolution of the instrument while focusing on design specifications, acoustics, and performance techniques from ancient Greece through African-American jazz.
+
 
 
 
@@ -268,6 +286,9 @@ Certificate of Participant National History Day Korea                           
 Best Debater                                                                                                                                             December 2024 Academic Excellence in Mathematics                                                                                                     December 2024
 Promising Young Writer                                                                                                                          December 2024
 Principal’s Honor Roll                                                                                                                             December 2024
+Social Science and Humanities Journal Certificate of Publication                                                              August 2026
+Zooniverse(Online Citizen Platform) Beluga Bits Volunteer Certificate                                                     August 2026
+Zooniverse(Online Citizen Platform) Marine Lens Volunteer Certificate                                                   August 2026
 
 image: placeholder
 <Arts Honors & Awards>

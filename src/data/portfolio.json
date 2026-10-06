@@ -6,12 +6,12 @@
     "heroImage": "images/intro/introimage.jpg",
     "about": "Hello I am Irene Minki Suh and I am a ninth grader at Fay School from the Republic of Korea. Hesperornis was a semi-aquatic bird that lived during the Cretaceous Period. They always had to dive underwater and hunt for food, despite the furious predators. Even knowing the risks, they always did. I believe this represents my way of living. People around me tell me to do only useful things, but I believe everything will be used one day. I do not regret spending my time on many different things rather than focusing on one thing when I was younger. I am still willing to take bigger risks as I grow, like how Hesperornis dives underwater every day.",
     "profileImage": "images/intro/profile.jpg",
-    "videoUrl": "https://www.youtube.com/embed/6mgNPUZqAmw",
+    "videoUrl": "https://www.youtube.com/embed/rH1UuhRG2pA",
     "contact": {
       "name": "Minki Suh",
-      "email": "minkisuh@caelumprep.com",
-      "tel": "(+82)10-6251-6701",
-      "address": "37-48 Jamwon-Ro, Seoul, South Korea"
+      "email": "suhm@fayschool.org",
+      "tel": "508-344-7585",
+      "address": "#301 155, UN Village 3-gil, Hannam-dong, Yongsan-gu, Seoul, South Korea"
     }
   },
   "academics": {
@@ -37,11 +37,19 @@
   },
   "activities": [
     {
-      "title": "Student Council & Class Representative",
+      "title": "Student Council",
       "org": "Seoul Academy",
       "period": "Aug 2023 — July 2025",
       "role": "Secretary · 7th Grade Representative · 6th Grade Representative",
-      "description": "Organized school events including the science fair, bazaar market, sports day, and donations to the Purme Foundation. Recorded weekly council meetings, strengthened public speaking, and learned to solve problems by listening to diverse student perspectives. As class representative, also supported admissions events and learned that understanding people is often more useful than only following the rule book.",
+      "description": "Organized school events including the science fair, bazaar market, sports day, and donations to the Purme Foundation, which supports people with autism. Recorded weekly council meetings, strengthened public speaking, and learned to solve problems by listening to diverse student perspectives.",
+      "media": ["https://www.youtube.com/watch?v=pX2h2gdSP1E"]
+    },
+    {
+      "title": "Class Representative",
+      "org": "Seoul Academy",
+      "period": "Aug 2023 — July 2025",
+      "role": "Assistant Guide",
+      "description": "Attended admissions events as an assistant guide, introducing faculties, facilities, curricula, and charity groups including Good Neighbors and the Purme Foundation. Learned that getting things done often depends on understanding how people feel, and how to say no when expectations are unrealistic.",
       "media": ["images/activities/council.PNG"]
     },
     {
@@ -58,7 +66,7 @@
       "period": "Jan 2016 — Present",
       "role": "Freehand · Ball · Clubs · Ribbon",
       "description": "Competed at The Fairy Korea, SHINE Cup, and Seoul RG Challenge Cup, placing second in Ball and Rhythm Gymnastics. Performing within 60–90 seconds trained me to handle anxiety, maintain extreme focus, and recover from visible failure without panic.",
-      "media": ["images/activities/rhythm.jpg"]
+      "media": ["https://www.youtube.com/watch?v=ZfpBdN6c6WE"]
     },
     {
       "title": "K-pop Dance",
@@ -66,14 +74,22 @@
       "period": "Jan 2025 — March 2025",
       "role": "Choreographer",
       "description": "Performed at Halloween and Winter Festival and adapted choreography inspired by “Super Shy” and “Rockstar.” Trying movements independently helped me lead the team and expand student engagement.",
-      "media": ["images/activities/K-pop.png"]
+      "media": ["https://www.youtube.com/watch?v=svDEqpIuuas"]
     },
     {
-      "title": "Orchestra & Wind Ensemble",
+      "title": "Orchestra",
       "org": "School Music Program",
-      "period": "Aug 2024 — Present",
+      "period": "Aug 2024 — Jun 2025",
+      "role": "Flutist",
+      "description": "Performed at the Thanksgiving Service, Christmas Festival, Spring Concert, and the Admissions Information Session. Learned to divide attention across the ensemble so every part could form a harmony.",
+      "media": ["https://www.youtube.com/watch?v=ZdLqFO6Ybuo"]
+    },
+    {
+      "title": "Wind Ensemble",
+      "org": "School Music Program",
+      "period": "Aug 2025 — Present",
       "role": "Flutist · First Chair",
-      "description": "Performed at Thanksgiving Service, Christmas Festival, admissions events, winter and spring concerts. Serving as second chair in eighth grade and first chair in ninth grade taught me to divide my attention, listen across the ensemble, and maintain precise tones with other flutists.",
+      "description": "Performed at the winter and spring concerts. Served as second chair in eighth grade and first chair in ninth grade, learning to keep a precise tone while playing with four other flutists.",
       "media": ["images/activities/orchestra.png"]
     },
     {
@@ -90,7 +106,7 @@
       "period": "June 2026 — Present",
       "role": "Flutist & Volunteer",
       "description": "Perform in volunteering events, including performances at a prison. I realized music is not only a personal pursuit, but also a way to donate talent and comfort communities.",
-      "media": ["images/activities/orchestra.png"]
+      "media": ["https://www.youtube.com/watch?v=EXwMRhyvPlc"]
     },
     {
       "title": "Eco-Alliance",
@@ -106,7 +122,7 @@
       "period": "February 2026 — Present",
       "role": "Singles & Doubles Player",
       "description": "Competed against St. Mark’s, Groton, Middlesex, Austin Prep, Windsor, and Dana Hall. Two games each week deepened my experience and strengthened cooperation with teammates.",
-      "media": ["images/activities/tennis.jpg"]
+      "media": ["https://www.youtube.com/watch?v=z9MJi_-yYUg"]
     },
     {
       "title": "Volleyball Junior Varsity",
@@ -162,7 +178,38 @@
       "period": "April 2026",
       "role": "Scoreboard & Poster Helper",
       "result": "Kept the scoreboard and created posters to cheer for teams, discovering that positive energy can support players on court.",
-      "media": []
+      "media": [],
+      "link": ""
+    },
+    {
+      "type": "volunteer",
+      "title": "Marine Lens: Florida Keys",
+      "org": "Western Dry Rocks",
+      "period": "August 2026",
+      "role": "Citizen Scientist",
+      "result": "Contributed to marine conservation by analyzing over 100 underwater video clips of the Western Dry Rocks ecosystem to classify fish species for a report on ecosystem observations.",
+      "media": [],
+      "link": "https://drive.google.com/file/d/1mVBHTCLfL7Lyn6pvLZVbj8ybyiN_KgA6/view?usp=sharing"
+    },
+    {
+      "type": "volunteer",
+      "title": "Beluga Bits",
+      "org": "Hudson Bay, Canada",
+      "period": "August 2026",
+      "role": "Citizen Scientist",
+      "result": "Analyzed underwater photography of beluga whales in Hudson Bay, classifying visual data to support researchers tracking population dynamics, migration, and social behavior.",
+      "media": [],
+      "link": "https://drive.google.com/file/d/1tJ4Hoa_wuGEmA3KVKLiGPHC4IOSHEc80/view?usp=sharing"
+    },
+    {
+      "type": "volunteer",
+      "title": "Red Cross Youth Orchestra Somang Prison Annual Recital",
+      "org": "Red Cross Youth Orchestra",
+      "period": "August 2026",
+      "role": "Flutist",
+      "result": "Performed with the Red Cross Youth Orchestra during volunteer visits to Somang Prison, sharing music with people who are socially isolated.",
+      "media": [],
+      "link": "https://www.youtube.com/watch?v=EXwMRhyvPlc"
     },
     {
       "type": "volunteer",
@@ -171,7 +218,8 @@
       "period": "April 2026",
       "role": "Event Helper",
       "result": "Hid eggs for the Pre-K hunt and adapted the environment to keep toddlers safe.",
-      "media": []
+      "media": [],
+      "link": ""
     },
     {
       "type": "volunteer",
@@ -180,7 +228,8 @@
       "period": "October 2025",
       "role": "Food Organizer",
       "result": "Organized food sent to charities, managed storage, and learned how a distribution center operates.",
-      "media": []
+      "media": [],
+      "link": ""
     },
     {
       "type": "volunteer",
@@ -189,18 +238,28 @@
       "period": "December 2025",
       "role": "Gift Coordinator",
       "result": "Organized donations by recipient and built age-appropriate auxiliary gift sets so a large influx of student donations was ready for delivery.",
-      "media": []
+      "media": [],
+      "link": ""
     }
   ],
   "research": [
     {
-      "title": "The Concord Review",
-      "institution": "Independent Historical Research",
-      "period": "Aug 2025 — Nov 2025",
-      "abstract": "A research and publication project examining Western interior history. Select the entry to expand the full project note and source link.",
-      "publication": "The Concord Review",
+      "title": "Western Interior Sea: Marine Life Before and After K-Pg Extinction",
+      "institution": "Curieux Review",
+      "period": "July 2026",
+      "abstract": "Authored a research paper that analyzes the prehistoric Western Interior Sea marine ecosystem and draws paleontological parallels between its eventual collapse and modern anthropogenic climate change.",
+      "publication": "Curieux Review",
       "link": "https://docs.google.com/document/d/1OfJgRQNE4EbtaRdvdlw6CpsWh8FTPu0A5Kc1FzxkorQ/edit?tab=t.0",
-      "media": ["images/research/westerninterior.png"]
+      "media": []
+    },
+    {
+      "title": "The Dynamic Nature of Western Music Throughout Its History",
+      "institution": "Social Science and Humanities Journal",
+      "period": "August 2026",
+      "abstract": "Authored a research paper by leveraging live performance experience and technical flute expertise to trace the historical evolution of the instrument while focusing on design specifications, acoustics, and performance techniques from ancient Greece through African-American jazz.",
+      "publication": "Social Science and Humanities Journal",
+      "link": "https://sshjournal.com/index.php/sshj/article/view/2399",
+      "media": []
     }
   ],
   "honors": [
@@ -210,7 +269,11 @@
       "issuer": "Academic Institutions",
       "date": "2021 — 2026",
       "grade": "High Honors · Awards · Certificates",
-      "media": ["placeholder"],
+      "media": [
+        "images/honors/social-science-certificate.png",
+        "images/honors/zooniverse-beluga-certificate.png",
+        "images/honors/zooniverse-projects-certificate.png"
+      ],
       "awards": [
         "Effort High Honors (Fay School) — Jun 2026",
         "Academic High Honors (Fay School) — Dec 2025",
@@ -224,7 +287,10 @@
         "Best Debater — December 2024",
         "Academic Excellence in Mathematics — December 2024",
         "Promising Young Writer — December 2024",
-        "Principal’s Honor Roll — December 2024"
+        "Principal’s Honor Roll — December 2024",
+        "Social Science and Humanities Journal Certificate of Publication — August 2026",
+        "Zooniverse (Online Citizen Platform) Beluga Bits Volunteer Certificate — August 2026",
+        "Zooniverse (Online Citizen Platform) Marine Lens Volunteer Certificate — August 2026"
       ]
     },
     {

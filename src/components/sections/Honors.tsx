@@ -11,7 +11,7 @@ export function Honors() {
       <div className="honor-groups">
         {portfolio.honors.map((group, groupIndex) => (
           <article className="honor-group" key={group.title}>
-            <Reveal className="honor-gallery">
+            <Reveal className={`honor-gallery${group.title.startsWith('Academic') ? ' certificate-gallery' : ''}`}>
               {group.media.map((path, imageIndex) => (
                 <Placeholder
                   key={`${path}-${imageIndex}`}

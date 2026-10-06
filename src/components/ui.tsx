@@ -21,6 +21,11 @@ export function Reveal({ children, delay = 0, className = '', ...props }: Reveal
   )
 }
 
+function youtubeEmbedUrl(path: string) {
+  const match = path.match(/(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([\w-]{11})/)
+  return match ? `https://www.youtube.com/embed/${match[1]}` : null
+}
+
 export function Placeholder({
   path,
   className = '',
@@ -37,6 +42,23 @@ export function Placeholder({
       ? path
       : `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`
     const fileName = path.split('/').pop() ?? 'Portfolio image'
+    const embedUrl = youtubeEmbedUrl(path)
+
+    if (embedUrl) {
+      return (
+        <figure className={`placeholder media-frame ${className}`}>
+          <div className="video-embed">
+            <iframe
+              src={embedUrl}
+              title="YouTube video"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+            />
+          </div>
+        </figure>
+      )
+    }
 
     return (
       <figure className={`placeholder media-frame ${className}`}>
